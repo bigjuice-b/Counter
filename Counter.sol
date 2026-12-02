@@ -2,7 +2,7 @@
 pragma solidity ^0.8.4;
 
 contract Counter {
-    int private count = 166;
+    int private count = 167;
     function incrementCounter() public {
         count += 1;
     }
